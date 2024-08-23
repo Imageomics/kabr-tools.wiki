@@ -69,8 +69,10 @@ You may download annotations for individual tasks, or the entire project.
 ![image](https://github.com/user-attachments/assets/16a0bf90-9dab-4e70-8c4b-d976a5f79a04)
 3. Export in "CVAT for video 1.1" format, select the option to "Save images", and click "Ok".
 ![image](https://github.com/user-attachments/assets/3bc8b2a0-152f-412a-9395-a0a596aec339)
+4. Once the export request is complete, navigate to the "Requests" tab and download the dataset.
+![image](https://github.com/user-attachments/assets/ba911424-9972-4720-8f0e-8713c4645b4c)
 
-4. To use your annotations.
+5. To use your annotations.
 > For detections: You may use your detections to create mini-scenes using [tracks_extractor.py](tracks_extractor.py). These mini-scenes be automatically annotated with behavior labels using [KABR model](https://huggingface.co/imageomics/x3d-kabr-kinetics).
 
 > For behaviors: You may use your annotated behaviors to fine-tune a behavior recognition model, such as X3D, or create time-budgets with [time_budget.ipynb](/examples/time_budget.ipynb).

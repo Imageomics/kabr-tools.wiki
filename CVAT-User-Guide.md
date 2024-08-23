@@ -60,12 +60,24 @@ Make sure to save current changes frequently. You can annotate part of a video a
 5. Once you are done annotating, save the annotations for a final time change the job status to “completed” and then select “Finish the job.”
 ![AD_4nXeCQj6SrrzTItZKtdR8PHcaQAUOa3Txe5RZlwVfV-QRo77jHmItcOJ_lbdjcaw0tDwXUIABxL-nfC49kexDusAZKQ-nrlwNVneu0Be8iVp1yQmBJm3rs_GP](https://github.com/user-attachments/assets/d6406758-75a0-4a99-a588-8fab66ff6127)
 
+
+# Downloading Annotations
+You may download annotations for individual tasks, or the entire project. 
+1. Click on the 3 vertical dots in the lower right corner of the project or task.
+2. Select "Export dataset" to export a project, or "Export task dataset" to export a task.
+![image](https://github.com/user-attachments/assets/d22d3265-9e26-4bd8-81de-403eb4215d1f)
+![image](https://github.com/user-attachments/assets/16a0bf90-9dab-4e70-8c4b-d976a5f79a04)
+3. Export in "CVAT for video 1.1" format, select the option to "Save images", and click "Ok".
+![image](https://github.com/user-attachments/assets/3bc8b2a0-152f-412a-9395-a0a596aec339)
+
+4. To use your annotations.
+> For detections: You may use your detections to create mini-scenes using [tracks_extractor.py](tracks_extractor.py). These mini-scenes be automatically annotated with behavior labels using [KABR model](https://huggingface.co/imageomics/x3d-kabr-kinetics).
+
+> For behaviors: You may use your annotated behaviors to fine-tune a behavior recognition model, such as X3D, or create time-budgets with [time_budget.ipynb](/examples/time_budget.ipynb).
+
+
 # Data Management for CVAT
 You may not want to keep all your data on the same server you use to run CVAT. The CVAT instance must have at least 20% memory free to operate. 
 In order to prevent out-of-memory issues, we kept our raw video data on a different server and moved the data back and forth to the server with our CVAT instance using [Globus](https://www.globus.org/).
 ￼
-
-
-
-
 

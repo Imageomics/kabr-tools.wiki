@@ -1,5 +1,11 @@
-# Setting up CVAT on remote server
+# Setting up CVAT
+We chose to set up a self-hosted instance of CVAT on a remote server. We chose this option so we could manage our data more easily, and every person on our team could access the server remotely to complete their annotations.
 We set up our instance of CVAT on a server with a AMD EPYC 7513 32-Core Processor, running Ubuntu 20.04.6 LTS (GNU/Linux 5.4.0-190-generic x86_64). 
+Please have a look at the [CVAT Installation Guide](https://docs.cvat.ai/docs/administration/basics/installation/#ubuntu-22042004-x86_64amd64) for instructions to set up the tool using Docker on a computer running Ubuntu OS. 
+
+Note: CVAT may also be accessed online using CVAT Cloud or installed locally on Microsoft, Apple, and Linux computers. See the CVAT [Getting Started](https://docs.cvat.ai/docs/getting_started/overview/) documentation for instructions.
+
+See CVAT's [Manuals](https://docs.cvat.ai/docs/manual/) for further information.
 
 # Accessing CVAT
 To use the CVAT web interface, users ran the following commands in their terminal:

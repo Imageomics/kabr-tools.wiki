@@ -8,9 +8,11 @@ Note: CVAT may also be accessed online using CVAT Cloud or installed locally on 
 See CVAT's [Manuals](https://docs.cvat.ai/docs/manual/) for further information.
 
 # Accessing CVAT
-To use the CVAT web interface, users ran the following commands in their terminal:
+After CVAT was set up on our remote server, users ran the following commands in their terminal to use the CVAT web interface:
 ssh username@servername -N -L 8080:localhost:8080
+
 Next, users navigated to Chrome, and entered 'http://localhost:8080/' into their browser to open the CVAT GUI.
+
 <img width="1070" alt="image" src="https://github.com/user-attachments/assets/0176b8f6-ca5d-416e-8ba8-a71ddc3d93ae">
 
 # Creating tasks in CVAT

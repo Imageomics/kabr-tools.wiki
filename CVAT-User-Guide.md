@@ -1,3 +1,4 @@
+# Setting up CVAT on remote server
 We set up our instance of CVAT on a server with a AMD EPYC 7513 32-Core Processor, running Ubuntu 20.04.6 LTS (GNU/Linux 5.4.0-190-generic x86_64). 
 
 # Accessing CVAT
@@ -67,8 +68,8 @@ You may download annotations for individual tasks, or the entire project.
 2. Select "Export dataset" to export a project, or "Export task dataset" to export a task.
 ![image](https://github.com/user-attachments/assets/d22d3265-9e26-4bd8-81de-403eb4215d1f)
 ![image](https://github.com/user-attachments/assets/16a0bf90-9dab-4e70-8c4b-d976a5f79a04)
-3. Export in "CVAT for video 1.1" format, select the option to "Save images", and click "Ok".
-![image](https://github.com/user-attachments/assets/3bc8b2a0-152f-412a-9395-a0a596aec339)
+3. Export in "CVAT for video 1.1" format, deselect the option to "Save images", and click "Ok".
+![image](https://github.com/user-attachments/assets/7678c340-99d4-437f-a153-f220e9149ddc)
 4. Once the export request is complete, navigate to the "Requests" tab and download the dataset.
 ![image](https://github.com/user-attachments/assets/ba911424-9972-4720-8f0e-8713c4645b4c)
 

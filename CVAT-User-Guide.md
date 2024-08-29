@@ -7,9 +7,52 @@ Note: CVAT may also be accessed online using CVAT Cloud or installed locally on 
 
 See CVAT's [Manuals](https://docs.cvat.ai/docs/manual/) for further information.
 
+## Detailed Installation Instructions
+**Retrieve the CVAT source code.**
+As of writing, the latest [release](https://github.com/cvat-ai/cvat/releases) of CVAT is v2.17.0. CVAT is updated frequently with new features and bug fixes. You may retrieve this (or any) specific version using `wget`:
+```bash
+CVAT_VERSION="v2.17.0" && CVAT_V="${CVAT_VERSION#v}"
+wget https://github.com/cvat-ai/cvat/archive/refs/tags/${CVAT_VERSION}.zip && unzip ${CVAT_VERSION}.zip && mv cvat-${CVAT_V} cvat && rm ${CVAT_VERSION}.zip && cd cvat
+```
+**Set the `CVAT_HOST` environment variable.** 
+>This should only be done once. Skip this if upgrading.
+```bash
+echo "export CVAT_HOST=localhost" >> ~/.bashrc
+source ~/.bashrc
+```
+**Optionally mount a host volume.**
+To access data within CVAT from the host machine (rather than needing to upload through the browser), create the file `docker-compose.override.yml` in the same directory as `docker-compose.yml`. Add the following to the `docker-compose.override.yml` file:
+```yaml
+services:
+  cvat_server:
+    volumes:
+      - cvat_share:/home/django/share:ro
+  cvat_worker_import:
+    volumes:
+      - cvat_share:/home/django/share:ro
+  cvat_worker_export:
+    volumes:
+      - cvat_share:/home/django/share:ro
+  cvat_worker_annotation:
+    volumes:
+      - cvat_share:/home/django/share:ro
+
+volumes:
+  cvat_share:
+    driver_opts:
+      type: none
+      device: /abs/path/to/host/data/directory # Edit this line
+      o: bind
+```
+**Build CVAT.**
+> Exclude the `-f docker-compose.override.yml` below if not mounting a host volume.
+```bash
+docker compose -f docker-compose.yml -f docker-compose.override.yml --build -d
+```
+
 # Accessing CVAT
 After CVAT was set up on our remote server, users ran the following commands in their terminal to use the CVAT web interface:
-ssh username@servername -N -L 8080:localhost:8080
+`ssh username@servername -N -L 8080:localhost:8080`
 
 Next, users navigated to Chrome, and entered 'http://localhost:8080/' into their browser to open the CVAT GUI.
 
@@ -89,6 +132,6 @@ You may download annotations for individual tasks, or the entire project.
 
 # Data Management for CVAT
 You may not want to keep all your data on the same server you use to run CVAT. The CVAT instance must have at least 20% memory free to operate. 
-In order to prevent out-of-memory issues, we kept our raw video data on a different server and moved the data back and forth to the server with our CVAT instance using [Globus](https://www.globus.org/).
-￼
+In order to prevent out-of-memory issues, we kept our raw video data on a different server and moved the data back and forth to the server with our CVAT instance using [Globus](https://www.globus.org/). In order to adopt this workflow, you should install [Globus Connect Personal](https://www.globus.org/globus-connect-personal) onto your server and provide it access to the directory for the host volume mounted to CVAT.
+
 

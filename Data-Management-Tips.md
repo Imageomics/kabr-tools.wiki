@@ -25,3 +25,4 @@ Preserving the highest-resolution videos possible for the mini-scenes is essenti
 - The CVAT instance must have at least **20% memory free to operate**
 - To prevent out-of-memory issues, we kept our raw video data on a different server and moved the data back and forth to the server with our CVAT instance using [Globus](https://www.globus.org/)
 - To adopt this workflow, you should install [Globus Connect Personal](https://www.globus.org/globus-connect-personal) onto your server and provide it access to the directory for the host volume mounted to CVAT.
+- If you are comfortable working with command-line tools, rsync will also work. For details, see the [rsync tutorial] (https://samuelstevens.me/writing/rsync).

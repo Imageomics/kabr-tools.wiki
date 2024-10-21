@@ -131,7 +131,6 @@ You may download annotations for individual tasks, or the entire project.
 
 
 # Data Management for CVAT
-You may not want to keep all your data on the same server you use to run CVAT. The CVAT instance must have at least 20% memory free to operate. 
-In order to prevent out-of-memory issues, we kept our raw video data on a different server and moved the data back and forth to the server with our CVAT instance using [Globus](https://www.globus.org/). In order to adopt this workflow, you should install [Globus Connect Personal](https://www.globus.org/globus-connect-personal) onto your server and provide it access to the directory for the host volume mounted to CVAT.
+See [Data-Management-Tips](https://github.com/Imageomics/kabr-tools/wiki/Data-Management-Tips) for details.
 
 

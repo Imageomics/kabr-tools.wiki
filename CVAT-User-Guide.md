@@ -125,9 +125,9 @@ You may download annotations for individual tasks, or the entire project.
 ![image](https://github.com/user-attachments/assets/ba911424-9972-4720-8f0e-8713c4645b4c)
 
 5. To use your annotations.
-> For detections: You may use your detections to create mini-scenes using [tracks_extractor.py](tracks_extractor.py). These mini-scenes be automatically annotated with behavior labels using [KABR model](https://huggingface.co/imageomics/x3d-kabr-kinetics).
+> For detections: You may use your detections to create mini-scenes using [tracks_extractor](https://github.com/Imageomics/kabr-tools/blob/master/README.md#step-2b-create-mini-scenes-from-tracks). These mini-scenes be automatically annotated with behavior labels using [KABR model](https://huggingface.co/imageomics/x3d-kabr-kinetics).
 
-> For behaviors: You may use your annotated behaviors to fine-tune a behavior recognition model, such as X3D, or create time-budgets with [time_budget.ipynb](/examples/time_budget.ipynb).
+> For behaviors: You may use your annotated behaviors to fine-tune a behavior recognition model, such as X3D, or create time-budgets with [notebooks/time_budget.ipynb](https://github.com/Imageomics/kabr-tools/blob/master/notebooks/time_budget.ipynb).
 
 
 # Data Management for CVAT

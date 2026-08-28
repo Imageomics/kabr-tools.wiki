@@ -33,18 +33,6 @@ AV | Automated with validation — automation plus systematic quality checks
 SA | Semi-automated — automation for early stages, human review of uncertain outputs
 M | Manual or intensive expert review
 
-
-## Contributing
-Additions and corrections are welcome via pull request. For a new entry please
-include: a DOI, the model architecture, the setting and species it was
-<em>validated</em> on, the pipeline stages it
-covers, and a link to code or weights where available. Autonomy-level
-suggestions should say what evidence supports them.
-
-<p>Entries must produce or evaluate <strong>behavior</strong> labels. Detection- and
-tracking-only tools belong in the two maintained resources linked at the top.</p>
-
-
 ## Behavior-recognition Tools
 
 ### 1. Behavior classification - video and pixel-based
@@ -158,8 +146,3 @@ suggestions should say what evidence supports them.
 
 Entries must produce or evaluate **behavior** labels. Detection- and
 tracking-only tools belong in the two maintained resources linked at the top.
-
-<!-- Spot-check before release: DOIs for VAME (Luxem et al. 2022), keypoint-MoSeq
-(Weinreb et al. 2024), and SimBA were compiled from reference metadata rather
-than verified against the publisher page. SimBA also has a later peer-reviewed
-version in Nature Neuroscience (2024) that may be the better citation. -->
